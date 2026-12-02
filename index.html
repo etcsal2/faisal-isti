@@ -148,7 +148,7 @@ h2{font-family:var(--script);font-weight:400;font-size:clamp(2.6rem,9vw,3.6rem);
 .gallery figure{break-inside:avoid;margin-bottom:.7rem;overflow:hidden;background:var(--sky-soft);cursor:zoom-in}
 .gallery img{width:100%;height:auto;transition:transform .5s ease}
 .gallery figure:hover img{transform:scale(1.04)}
-.gallery:empty::after{content:"Foto belum ditambahkan. Letakkan foto1.jpg sampai foto30.jpg di repo.";display:block;color:var(--muted);font-style:italic;column-span:all}
+.gallery:empty::after{content:"Foto belum ditambahkan. Letakkan foto1.jpg sampai foto38.jpg di repo.";display:block;color:var(--muted);font-style:italic;column-span:all}
 #lightbox{position:fixed;inset:0;z-index:200;background:rgba(10,24,42,.94);display:none;align-items:center;justify-content:center;padding:1rem}
 #lightbox.show{display:flex}
 #lightbox img{max-height:86vh;max-width:94vw;object-fit:contain}
@@ -448,7 +448,7 @@ body.opened .hero-rise{animation:rise 1.6s .5s both cubic-bezier(.2,.7,.2,1)}
    ========================================================= */
 var CONFIG = {
   tanggalAcara: "2026-12-13T08:00:00+07:00",
-  jumlahFoto: 30,                // maksimal 30, nama file: foto1.jpg ... foto30.jpg
+  jumlahFoto: 38,                // maksimal 38, nama file: foto1.jpg ... foto38.jpg
 
   /* Ucapan & Doa: tempel URL Web App Google Apps Script (berakhiran /exec) di sini */
   sheetUrl: "https://script.google.com/macros/s/AKfycbwtyCE_PUK5JdJGl-8TjIvhAMwe8oA0ir8wqP-gq4GaeKPWDpuGfHQX7T-l2coEkpieQQ/exec"
@@ -524,7 +524,7 @@ var CONFIG = {
   /* galeri (foto yang tidak ada otomatis dilewati) */
   var gallery = document.getElementById('gallery');
   var shown = [];
-  var n = Math.min(CONFIG.jumlahFoto, 30);
+  var n = Math.min(CONFIG.jumlahFoto, 38);
   for (var i = 1; i <= n; i++) (function(i){
     findPhoto('foto' + i, function(url){
       var fig = document.createElement('figure');
